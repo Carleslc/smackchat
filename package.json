@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@quasar/extras": "^1.0.0",
-    "firebase": "^7.6.2",
+    "firebase": "^13.5.1",
     "quasar": "^1.0.0"
   },
   "devDependencies": {
